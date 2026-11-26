@@ -15,10 +15,13 @@
 
         window = {
           material = "theme";
-          padding_x = 4.0;
+          padding_x = 6.0;
           padding_y = 8.0;
           confirm_close = false;
           active_pane_border = true;
+          sidebar_group_by_repo = false;
+          sidebar_usage_claude = true;
+          sidebar_agent_rows = 0;
         };
 
         colors.theme = "light:iTerm2 Solarized Light,dark:Black Metal (Mayhem)";

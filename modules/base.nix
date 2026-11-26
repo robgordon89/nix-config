@@ -50,6 +50,7 @@ in
       homeManager.onePassword
       homeManager.ghostty
       homeManager.thurm
+      homeManager.metla
       homeManager.vscode
       homeManager.git
       homeManager.gh

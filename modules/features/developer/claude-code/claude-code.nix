@@ -63,6 +63,8 @@
             "Bash(tofu fmt:*)"
             "Bash(tofu state list:*)"
             "Bash(tofu state show:*)"
+            "Bash(dbrediag:*)"
+            "Bash(duckdb:*)"
           ];
           ask = [
             "Bash(gh pr merge:*)"
@@ -82,6 +84,12 @@
             "Bash(git push -f:*)"
           ];
         };
+        sandbox.excludedCommands = [
+          "dbrediag:*"
+          "dbrediag"
+          "duckdb:*"
+          "duckdb"
+        ];
         hooks = lib.mapAttrs (_: thurmHook) {
           SessionStart = "session-start";
           UserPromptSubmit = "prompt-submit";
@@ -118,7 +126,10 @@
       };
 
       # Claude Code settings
-      home.file.".claude/settings.json".text = builtins.toJSON settings;
+      home.file.".claude/settings.json" = {
+        text = builtins.toJSON settings;
+        force = true;
+      };
 
       # Global instructions loaded into every Claude Code session
       home.file.".claude/CLAUDE.md".source = ./_config/CLAUDE.md;
