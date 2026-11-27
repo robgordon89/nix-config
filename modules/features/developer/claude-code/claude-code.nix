@@ -1,20 +1,8 @@
 { ... }:
 {
   flake.modules.homeManager.claudeCode =
-    { pkgs, lib, ... }:
+    { pkgs, ... }:
     let
-      thurmHook = event: [
-        {
-          hooks = [
-            {
-              type = "command";
-              command = ''[ -n "$THURM_PANE_ID" ] && "''${THURM_BIN_DIR:+$THURM_BIN_DIR/}thurm" agent-hook claude ${event}; true'';
-              timeout = 5;
-            }
-          ];
-        }
-      ];
-
       # Verbatim from `rex skill setup --agent claude`; settings.json is read-only so rex can't add it.
       rexSessionStart = [
         {
@@ -107,18 +95,9 @@
           "duckdb:*"
           "duckdb"
         ];
-        hooks =
-          lib.mapAttrs (_: thurmHook) {
-            SessionStart = "session-start";
-            UserPromptSubmit = "prompt-submit";
-            Notification = "notification";
-            PostToolUse = "tool-complete";
-            Stop = "stop";
-            SessionEnd = "session-end";
-          }
-          // {
-            SessionStart = thurmHook "session-start" ++ rexSessionStart;
-          };
+        hooks = {
+          SessionStart = rexSessionStart;
+        };
         enabledPlugins = {
           "query@victoriametrics-tools" = true;
           "diagnostics@victoriametrics-tools" = true;
