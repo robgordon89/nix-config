@@ -15,6 +15,19 @@
         }
       ];
 
+      # Verbatim from `rex skill setup --agent claude`; settings.json is read-only so rex can't add it.
+      rexSessionStart = [
+        {
+          hooks = [
+            {
+              type = "command";
+              command = "/bin/sh -c 'rex __internal session-start --agent claude --feature-session-naming=false 2>/dev/null || true'";
+              timeout = 5;
+            }
+          ];
+        }
+      ];
+
       settings = {
         prefersReducedMotion = true;
         feedbackSurveyRate = 0;
@@ -90,14 +103,18 @@
           "duckdb:*"
           "duckdb"
         ];
-        hooks = lib.mapAttrs (_: thurmHook) {
-          SessionStart = "session-start";
-          UserPromptSubmit = "prompt-submit";
-          Notification = "notification";
-          PostToolUse = "tool-complete";
-          Stop = "stop";
-          SessionEnd = "session-end";
-        };
+        hooks =
+          lib.mapAttrs (_: thurmHook) {
+            SessionStart = "session-start";
+            UserPromptSubmit = "prompt-submit";
+            Notification = "notification";
+            PostToolUse = "tool-complete";
+            Stop = "stop";
+            SessionEnd = "session-end";
+          }
+          // {
+            SessionStart = thurmHook "session-start" ++ rexSessionStart;
+          };
         enabledPlugins = {
           "query@victoriametrics-tools" = true;
           "diagnostics@victoriametrics-tools" = true;

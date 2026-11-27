@@ -25,6 +25,7 @@ in
       # developer category (darwin-side pieces)
       darwin.onePassword # cask: 1password
       darwin.ghostty # cask: ghostty
+      darwin.rex # Rex.app installed from DMG
       darwin.vscode # cask: visual-studio-code
       darwin.tablepro # cask: tablepro
       darwin.tailscale # cask: tailscale-app
@@ -49,6 +50,7 @@ in
       homeManager.packagesOps
       homeManager.onePassword
       homeManager.ghostty
+      homeManager.rex
       homeManager.thurm
       homeManager.metla
       homeManager.vscode

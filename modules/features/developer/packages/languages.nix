@@ -1,10 +1,11 @@
 { ... }:
 {
   flake.modules.homeManager.packagesLanguages =
-    { config
-    , lib
-    , pkgs
-    , ...
+    {
+      config,
+      lib,
+      pkgs,
+      ...
     }:
     lib.mkIf (lib.elem "languages" config.meta.packages.groups) {
       home.packages =

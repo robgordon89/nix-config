@@ -11,6 +11,7 @@
       defaultApps = [
         { app = "/Applications/Brave Browser.app"; }
         { app = "/Applications/Visual Studio Code.app"; }
+        { app = "/Applications/Rex.app"; }
         { app = "/Applications/Thurm.app"; }
         { app = ""; }
         { app = "/Applications/1Password.app"; }
