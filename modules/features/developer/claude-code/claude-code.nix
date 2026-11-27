@@ -44,6 +44,7 @@
             "Bash(git show:*)"
             "Bash(git add:*)"
             "Bash(git commit:*)"
+            "Bash(git -c commit.gpgsign=false commit:*)"
             "Bash(git push:*)"
             "Bash(gh pr view:*)"
             "Bash(gh pr diff:*)"
@@ -83,7 +84,10 @@
             "Bash(gh pr merge:*)"
           ];
           deny = [
-            "Edit(**/.env*)"
+            "Edit(**/.env)"
+            "Edit(**/.env.local)"
+            "Edit(**/.env.*.local)"
+            "Edit(**/.env.production)"
             "Edit(**/*.pem)"
             "Edit(**/*.key)"
             "Edit(**/id_rsa*)"

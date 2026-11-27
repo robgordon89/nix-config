@@ -67,6 +67,11 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
+    varlock = {
+      url = "github:nklmilojevic/varlock-flake";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+
     thurm = {
       url = "github:nklmilojevic/thurm";
       inputs.nixpkgs.follows = "nixpkgs";

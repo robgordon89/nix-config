@@ -31,6 +31,7 @@ in
       darwin.tailscale # cask: tailscale-app
       darwin.medis # cask: medis
       darwin.syntaxHighlight # cask: syntax-highlight
+      darwin.localDevenv # 127.0.0.2 loopback + dnsmasq *.test
 
       # desktop category
       darwin.brave # cask: brave-browser

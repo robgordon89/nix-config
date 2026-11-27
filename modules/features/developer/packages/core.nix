@@ -78,6 +78,7 @@
               lefthook
               sofka
               xcodegen
+              varlock
               ;
           };
         in
