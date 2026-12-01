@@ -8,4 +8,8 @@
       }
     ];
   };
+
+  flake.modules.homeManager.hex = {
+    home.file.".config/hex/hex.config.ts".source = ./_config/hex.config.ts;
+  };
 }
