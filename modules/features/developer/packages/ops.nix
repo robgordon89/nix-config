@@ -16,6 +16,7 @@
               kubectx
               fluxcd
               kubeconform
+              shellcheck
               kubernetes-helm
               skaffold
               kubebuilder
