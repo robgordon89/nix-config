@@ -1,0 +1,45 @@
+{
+  "dictation_processing.default_mode": {
+    "applications": [],
+    "browser_hosts": [],
+    "name": "Global",
+    "post_processing": {
+      "deadline_seconds": 30,
+      "enabled": false,
+      "model": null,
+      "prompt": "Rewrite the transcript into clear, natural text while preserving the speaker's intended meaning.",
+      "variant": null
+    },
+    "replacements": [
+      {
+        "matched_phrase": "um",
+        "output": ""
+      },
+      {
+        "matched_phrase": "uh",
+        "output": ""
+      }
+    ],
+    "transformations": []
+  },
+  "dictation_processing.modes": [
+    {
+      "applications": [
+        "Rex"
+      ],
+      "browser_hosts": [],
+      "name": "Rex",
+      "post_processing": {
+        "deadline_seconds": 30,
+        "enabled": false,
+        "model": null,
+        "prompt": "",
+        "variant": null
+      },
+      "replacements": [],
+      "transformations": [
+        "rex-submit"
+      ]
+    }
+  ]
+}
