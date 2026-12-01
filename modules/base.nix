@@ -72,7 +72,6 @@ in
 
       # desktop category
       homeManager.hammerspoon
-      homeManager.hex
     ];
   };
 }
