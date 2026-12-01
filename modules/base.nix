@@ -37,6 +37,7 @@ in
       darwin.brave # cask: brave-browser
       darwin.hammerspoon # cask: hammerspoon
       darwin.cleanshot # cask: cleanshot
+      darwin.hex # cask: anomalyco/tap/hex
     ];
 
     home-manager.sharedModules = [

@@ -221,6 +221,22 @@
         "type": "github"
       }
     },
+    "homebrew-anomalyco": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1796018032,
+        "narHash": "sha256-t9D35CiArDLWD/SkN6/DQ07+jdL/rTs+euMklqV1LGE=",
+        "owner": "anomalyco",
+        "repo": "homebrew-tap",
+        "rev": "68407c7fea12ec0d75824759519def8ee08e9c0f",
+        "type": "github"
+      },
+      "original": {
+        "owner": "anomalyco",
+        "repo": "homebrew-tap",
+        "type": "github"
+      }
+    },
     "homebrew-cask": {
       "flake": false,
       "locked": {
@@ -304,7 +320,7 @@
         "sefko": "sefko"
       },
       "locked": {
-        "narHash": "sha256-UrKGIC6isnpcaeVwGLAZ9XnQvtA++zLtBC3UiZUerGo=",
+        "narHash": "sha256-Q8+cH3tMnqef4ptRNnPENlEHzedVwu3NwuMVuV2gO7o=",
         "path": "/Users/robert/.config/mailerlite/nix-config",
         "type": "path"
       },
@@ -564,6 +580,7 @@
         "claude-code-overlay": "claude-code-overlay",
         "flake-parts": "flake-parts_2",
         "home-manager": "home-manager",
+        "homebrew-anomalyco": "homebrew-anomalyco",
         "homebrew-cask": "homebrew-cask",
         "homebrew-core": "homebrew-core",
         "import-tree": "import-tree",
@@ -588,11 +605,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795689650,
-        "narHash": "sha256-gvke5rg5P9S2TAXdOASCqEPc/OdvPKaHIGoMlbYLJ/E=",
+        "lastModified": 1796037704,
+        "narHash": "sha256-RPXxaeH+QYru3gHcECgrhECLiFpFBjnzrg+/bXbpNQQ=",
         "owner": "oxalica",
         "repo": "rust-overlay",
-        "rev": "8771c4aba509d6efb8bf376fd8cb657cce52b013",
+        "rev": "b444040d9bdb292abbd223922d24d57f7ee8b7cd",
         "type": "github"
       },
       "original": {
@@ -610,11 +627,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795613606,
+        "lastModified": 1796044735,
         "narHash": "sha256-yhBcZ3MCKNbNKVKyecqnH/kws2VL5azb1nyEuzUO6VU=",
         "owner": "nklmilojevic",
         "repo": "sefko",
-        "rev": "3db41a67bce7d603bd7ea6ebc0a6ee8c696c8ae9",
+        "rev": "63e915fbfd00704e21a08d173867e8466493f83f",
         "type": "github"
       },
       "original": {
@@ -700,11 +717,11 @@
         "rust-overlay": "rust-overlay"
       },
       "locked": {
-        "lastModified": 1795771525,
-        "narHash": "sha256-tH218kUEiw0qo28uFxpA6yqvf0n6nAjCbjfa7+RBQg8=",
+        "lastModified": 1796127684,
+        "narHash": "sha256-GW7FAm8bZVYJUz59u6ZfkWq/WnZgyVgQePW0C7xsCLs=",
         "owner": "nklmilojevic",
         "repo": "thurm",
-        "rev": "bed85dcffc73a9dbbc2a9f4a9c1f0f949f1b1575",
+        "rev": "c7ff10cdb4a6d4a02812ad15581c3da863df66d1",
         "type": "github"
       },
       "original": {
