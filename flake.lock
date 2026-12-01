@@ -23,11 +23,11 @@
         "nixpkgs": "nixpkgs"
       },
       "locked": {
-        "lastModified": 1795575131,
-        "narHash": "sha256-AoHXZFjQBGjGiX6ZLJi4y9B2aBmadLtv6VmccdUTJv4=",
+        "lastModified": 1796082633,
+        "narHash": "sha256-G2Y/QAz+CbikQ58jTGlxh546ggomuE4smi4fDsv2/mg=",
         "owner": "nklmilojevic",
         "repo": "claude-code-overlay",
-        "rev": "15186714cbedd2d9bdab63e933e0bd0aabee89f2",
+        "rev": "63a6b0e48291ff766072ac065d7c76ce3a29dd3e",
         "type": "github"
       },
       "original": {
@@ -649,11 +649,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795775389,
-        "narHash": "sha256-8uIU12cATA9Cy3OPx8+tjmkCUKiMJDPOG2THG6RI7SI=",
+        "lastModified": 1796044737,
+        "narHash": "sha256-Ky4MXvDN2AQthtxjvVD8UnNKEEOl14JAl2U4Lprlwpg=",
         "owner": "nklmilojevic",
         "repo": "sofka",
-        "rev": "60774593bd99b6434a410a805347a59d25403b1f",
+        "rev": "4d3e2a80a62448d38ec3e9f22d92625cafe8ab61",
         "type": "github"
       },
       "original": {
@@ -717,11 +717,11 @@
         "rust-overlay": "rust-overlay"
       },
       "locked": {
-        "lastModified": 1796127684,
-        "narHash": "sha256-GW7FAm8bZVYJUz59u6ZfkWq/WnZgyVgQePW0C7xsCLs=",
+        "lastModified": 1796143107,
+        "narHash": "sha256-kh2qh8oZNeCSJG2dCXhnAAu5/J/ITZwVvJHekhxvZ4E=",
         "owner": "nklmilojevic",
         "repo": "thurm",
-        "rev": "c7ff10cdb4a6d4a02812ad15581c3da863df66d1",
+        "rev": "79ef56410ff918ca5f0a624c9d04a79a01f935d4",
         "type": "github"
       },
       "original": {
