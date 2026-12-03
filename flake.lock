@@ -320,7 +320,7 @@
         "sefko": "sefko"
       },
       "locked": {
-        "narHash": "sha256-Q8+cH3tMnqef4ptRNnPENlEHzedVwu3NwuMVuV2gO7o=",
+        "narHash": "sha256-oyi9CKsu3sCfxOTxLEBpsBb7VgHq3U2EsF3w5uVdvdY=",
         "path": "/Users/robert/.config/mailerlite/nix-config",
         "type": "path"
       },
@@ -351,14 +351,15 @@
     "mailersend-cli": {
       "inputs": {
         "flake-utils": "flake-utils_2",
-        "nixpkgs": "nixpkgs_3"
+        "nixpkgs": "nixpkgs_3",
+        "vesnik": "vesnik"
       },
       "locked": {
-        "lastModified": 1794408149,
-        "narHash": "sha256-T+irJF8u24NWav8cWfxqoVFG5vhnDWS3in9esFElZPI=",
+        "lastModified": 1796303092,
+        "narHash": "sha256-lrbEZlSPhctn146omKgecHs/UdF6bnWCVhJc77RgV0E=",
         "owner": "mailersend",
         "repo": "mailersend-cli",
-        "rev": "0e63eff3b9a775d76d322eeaee6eee30eabbdbd0",
+        "rev": "f1efcf3be899a74c9933e2b623ec34cec9c981ba",
         "type": "github"
       },
       "original": {
@@ -561,6 +562,22 @@
     },
     "nixpkgs_4": {
       "locked": {
+        "lastModified": 1796098639,
+        "narHash": "sha256-1y2szwdr6vwZPJjJIPUh8pK+OFvCTaKpjpRpqIEb+dA=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "8c5f4a7eea85fbc561588082cbc4da65305f3cda",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "nixos-26.05",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "nixpkgs_5": {
+      "locked": {
         "lastModified": 1791487292,
         "narHash": "sha256-tqM7xDEsaeK1p6VvRygeZ9LkQRpUUkbRT02BHv6hnTM=",
         "owner": "NixOS",
@@ -590,7 +607,7 @@
         "nix-darwin": "nix-darwin",
         "nix-homebrew": "nix-homebrew",
         "nix4vscode": "nix4vscode",
-        "nixpkgs": "nixpkgs_4",
+        "nixpkgs": "nixpkgs_5",
         "nixpkgs-stable": "nixpkgs-stable",
         "sofka": "sofka",
         "thurm": "thurm",
@@ -748,6 +765,25 @@
       "original": {
         "owner": "nklmilojevic",
         "repo": "varlock-flake",
+        "type": "github"
+      }
+    },
+    "vesnik": {
+      "inputs": {
+        "nixpkgs": "nixpkgs_4"
+      },
+      "locked": {
+        "lastModified": 1794759744,
+        "narHash": "sha256-DGp9/ankQp7157pbwsEQ5FEyaCen5760J2MDvUsFpTM=",
+        "owner": "nklmilojevic",
+        "repo": "vesnik",
+        "rev": "64e3cac3695b53302111a9310fa7a56fded6dd1c",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nklmilojevic",
+        "ref": "v0.4.1",
+        "repo": "vesnik",
         "type": "github"
       }
     }
