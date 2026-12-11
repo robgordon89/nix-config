@@ -68,6 +68,9 @@ macOS, nix + home-manager (`~/nix-config`), direnv, zsh. Repos live in
 `~/dev/<org>/<repo>` — orgs are `mailerlite`, `mailersend`, `mailercheck`, plus
 `~/dev/hack` for throwaways; `../mailerlite` means that layout.
 
+`sed` on my PATH is GNU sed from nix, not the macOS one: `sed -i ''` breaks
+(GNU reads `''` as the script). Write `sed -i` with no suffix, or use `perl -pi -e`.
+
 Prefer the repo's own task runner (`just`, `task`) and its flake devshell over
 ad-hoc tooling. Never install anything — it goes through `~/nix-config`.
 
