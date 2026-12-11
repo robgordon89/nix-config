@@ -53,7 +53,6 @@ in
       homeManager.onePassword
       homeManager.ghostty
       homeManager.rex
-      homeManager.thurm
       homeManager.metla
       homeManager.vscode
       homeManager.git

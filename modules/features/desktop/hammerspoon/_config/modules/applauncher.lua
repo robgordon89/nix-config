@@ -10,6 +10,5 @@ hs.spoons.use("AppLauncher", {
         c = "Visual Studio Code",
         s = "Slack",
         g = "Ghostty",
-        t = "Thurm",
     },
 })

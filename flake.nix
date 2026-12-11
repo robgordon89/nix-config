@@ -77,11 +77,6 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
-    thurm = {
-      url = "github:nklmilojevic/thurm";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
-
     metla = {
       url = "github:nklmilojevic/metla";
       inputs.nixpkgs.follows = "nixpkgs";

@@ -6,7 +6,6 @@ local jankeykey_apps = {
     "Cursor",
     "WezTerm",
     "Ghostty",
-    "Thurm",
     "Rex",
     "Brave Browser",
     "Slack",

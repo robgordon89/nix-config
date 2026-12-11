@@ -15,7 +15,6 @@
         "Cursor"
         "wezterm-gui"
         "ghostty"
-        "Thurm"
         "Rex"
         "Brave Browser"
         "Slack"
