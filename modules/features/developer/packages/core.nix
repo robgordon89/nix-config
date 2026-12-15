@@ -43,6 +43,7 @@
               wireguard-tools
               tart
               zstd
+              p7zip
               slides
               ;
             yq-go = pkgs.lib.hiPrio pkgs.yq-go;

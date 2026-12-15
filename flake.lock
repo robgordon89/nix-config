@@ -23,11 +23,11 @@
         "nixpkgs": "nixpkgs"
       },
       "locked": {
-        "lastModified": 1796082633,
-        "narHash": "sha256-G2Y/QAz+CbikQ58jTGlxh546ggomuE4smi4fDsv2/mg=",
+        "lastModified": 1797047611,
+        "narHash": "sha256-rt9qiRk50GZUxdu/oDmlKeHmtvAvGHWRwQ6q5p4iyAk=",
         "owner": "nklmilojevic",
         "repo": "claude-code-overlay",
-        "rev": "63a6b0e48291ff766072ac065d7c76ce3a29dd3e",
+        "rev": "0ed0d4add31d8c2de7d82877be73746dd85bb277",
         "type": "github"
       },
       "original": {
@@ -324,7 +324,7 @@
         "varlock-flake": "varlock-flake"
       },
       "locked": {
-        "narHash": "sha256-89AfbWStwcRdWMFpaQO2mOOJ5OcE9fQrfWDktiFDd74=",
+        "narHash": "sha256-vDRMOwrYCVwDOreqgfRO9HfN9VvkPZ+0+q92P5D2iYs=",
         "path": "/Users/robert/.config/mailerlite/nix-config",
         "type": "path"
       },
