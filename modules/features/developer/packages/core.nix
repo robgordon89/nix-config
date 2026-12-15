@@ -30,6 +30,7 @@
               nixpkgs-fmt
               poetry
               go-task
+              just
               chart-testing
               cmctl
               swaks
