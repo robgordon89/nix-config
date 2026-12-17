@@ -23,11 +23,11 @@
         "nixpkgs": "nixpkgs"
       },
       "locked": {
-        "lastModified": 1797047611,
-        "narHash": "sha256-rt9qiRk50GZUxdu/oDmlKeHmtvAvGHWRwQ6q5p4iyAk=",
+        "lastModified": 1797337270,
+        "narHash": "sha256-3l6Hm14LwkmMB0X5HYVXMCFRP+1wTwZud9PHp8b0VYw=",
         "owner": "nklmilojevic",
         "repo": "claude-code-overlay",
-        "rev": "0ed0d4add31d8c2de7d82877be73746dd85bb277",
+        "rev": "7c03d0508898afe3750525721f69b42a3bc8d1f5",
         "type": "github"
       },
       "original": {
