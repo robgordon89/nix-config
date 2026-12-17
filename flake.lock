@@ -324,7 +324,7 @@
         "varlock-flake": "varlock-flake"
       },
       "locked": {
-        "narHash": "sha256-vDRMOwrYCVwDOreqgfRO9HfN9VvkPZ+0+q92P5D2iYs=",
+        "narHash": "sha256-AACk4fr2ZqlNaPKR2gLgXjqRlWuziKeIav2UJZN/RkM=",
         "path": "/Users/robert/.config/mailerlite/nix-config",
         "type": "path"
       },
