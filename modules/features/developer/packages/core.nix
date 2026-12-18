@@ -1,11 +1,10 @@
 { ... }:
 {
   flake.modules.homeManager.packagesCore =
-    {
-      config,
-      lib,
-      pkgs,
-      ...
+    { config
+    , lib
+    , pkgs
+    , ...
     }:
     lib.mkIf (lib.elem "core" config.meta.packages.groups) {
       home.packages =
@@ -46,6 +45,7 @@
               zstd
               p7zip
               slides
+              ffmpeg
               ;
             yq-go = pkgs.lib.hiPrio pkgs.yq-go;
 
